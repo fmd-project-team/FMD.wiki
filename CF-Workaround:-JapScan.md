@@ -1,4 +1,4 @@
-JapScan uses a first-tier Cloudflare instance that checks the browser session at the first visit. The lifespan of Cloudflare browser sessions are relatively short and you will have to repead the following steps everytime you get to see a new Cloudflare browser check.
+JapScan uses a first-tier Cloudflare instance that checks the browser session at the first visit. The lifespan of Cloudflare browser sessions are relatively short and you will have to repeat the following steps everytime you get to see a new Cloudflare browser check.
 ***
 ### The problem
 When trying to fetch manga info or checking for new chapters FMD can't get any infos or chapters. When trying to manually check the manga info, it could look like this:
