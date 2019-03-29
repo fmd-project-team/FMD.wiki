@@ -11,6 +11,8 @@ Go to [JapScan](https://www.japscan.to/) and wait until the Cloudflare browser c
 
 ![FirstTierCloudflareBrowserCheck](https://raw.githubusercontent.com/SDXC/FMD/master/wiki/images/cloudflare-workarounds/japscan/FirstTierCloudflareBrowserCheck.png)
 
+If the Cloudflare browser check didn't show, it would be okay, because you already have a working session.
+
 ***
 ### Get the UserAgent string
 The following steps were done with **Mozilla Firefox**. Other browsers also have developer tools, but are a bit different.
