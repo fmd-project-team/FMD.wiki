@@ -19,7 +19,7 @@ After the website is loaded properly, press **F12** to open the developer tools.
 
 ![FirefoxUserAgent](https://raw.githubusercontent.com/SDXC/FMD/master/wiki/images/cloudflare-workarounds/japscan/FirefoxUserAgent.png)
 
-Now you have to put the UserAgent string into the advanced settings for JapScan in FMD:
+Now you have to put the UserAgent string into the advanced settings for JapScan in FMD and set all shown values to **1**:
 
 ![FMDAddUserAgent](https://raw.githubusercontent.com/SDXC/FMD/master/wiki/images/cloudflare-workarounds/japscan/FMDAddUserAgent.png)
 
