@@ -34,9 +34,9 @@ These cookies all have to be added to the advanced settings for JapScan in FMD:
 ![FMDAddCookieSettings](https://raw.githubusercontent.com/SDXC/FMD/master/wiki/images/cloudflare-workarounds/japscan/FMDAddCookieSettings.png)
 
 The cookies in FMD should be set in the following format:
-**__cfduid=xxxxxx;**
-**cf_clearance=xxxxxx;**
-**session=xxxxxx**
+__cfduid=xxxxxx;
+cf_clearance=xxxxxx;
+session=xxxxxx
 
 Please note, that you have to correctly set the '=' and ';' characters!
 
