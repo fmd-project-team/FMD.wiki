@@ -5,6 +5,7 @@
 Many manga websites use Cloudflare for DDoS mitigation. Because many of these websites enable the Cloudflare browser check by default, the users of FMD are forced to repeatedly use workarounds, utilizing the cookies from browser sessions. How to do that will be covered in the following pages.
 
 * [JapScan](https://github.com/SDXC/FMD/wiki/CF-Workaround:-JapScan)
+* [PsychoPlay](https://github.com/SDXC/FMD/wiki/CF-Workaround:-PsychoPlay)
 
 ## Troubleshooting Guides
 If you have trouble using FMD you may find some answers here.
