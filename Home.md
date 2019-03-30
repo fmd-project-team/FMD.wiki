@@ -7,7 +7,7 @@ Many manga websites use Cloudflare for DDoS mitigation. Because many of these we
 * [JapScan](https://github.com/SDXC/FMD/wiki/CF-Workaround:-JapScan)
 * [PsychoPlay](https://github.com/SDXC/FMD/wiki/CF-Workaround:-PsychoPlay)
 
-On a sidenote: I will look into possible solutions for bypassing Cloudflare automatically, but it will take bit of time. Please bear with the workarounds for now.
+On a sidenote: I will look into possible solutions for bypassing Cloudflare automatically, but it will take a bit of time. Please bear with the workarounds for now.
 
 ## Troubleshooting Guides
 If you have trouble using FMD you may find some answers here.
