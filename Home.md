@@ -18,7 +18,7 @@ Developers or other contributors will find infos here.
 
 ## Useful Informations
 #### Fresh Install
-Since FMD doesn't have a built-in backup utility, if you are experiencing either empty chapter lists or some other problems, check if our IP isn't banned or your ISP hasn't blocked that site. After that, trying _Fresh Install_ might be a solution for you. Here are the files you might want to keep : 
+Since FMD doesn't have a built-in backup utility, if you are experiencing either empty chapter lists or some other problems, check if your IP isn't banned or your ISP hasn't blocked that site. After that, trying _Fresh Install_ might be a solution for you. Here are the files you might want to keep : 
 
 - ``config\config.ini`` -> Your personal settings (keeps save here info etc)
 - ``config\modules.json`` -> Your personal entries for sites (User Agent etc)
