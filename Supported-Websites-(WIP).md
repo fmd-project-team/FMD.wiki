@@ -1,14 +1,32 @@
-Legend:  
+Legend
+------
+**Domain**  
   
-[![github.com](https://img.shields.io/website/https/github.com.svg?label=github.com&up_message=online&down_message=offline%20%2F%20cf)] : Website is online.
-[![website.url](https://img.shields.io/website/http/website.url.svg?label=website.url&up_message=online&down_message=offline%20%2F%20cf)] : Website is either offline or uses Cloudflare "I'm Under Attack Mode" (IUAM).
+The domain badges are dynamically generated. So it gives you always the actual status of the listed websites:  
   
+![github.com](https://img.shields.io/website/https/github.com.svg?label=github.com&up_message=online&down_message=offline%20%2F%20cf) : Website is online.  
+![website.url](https://img.shields.io/website/http/website.url.svg?label=website.url&up_message=online&down_message=offline%20%2F%20cf) : Website is either offline or uses Cloudflare "I'm Under Attack Mode" (IUAM).  
   
-| Website         | Domain                                                                                                                                                                                              | Status                                                                        | Module                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|:---------------------------------------------------------------------:|
-| IsekaiRaw       | [![isekairaw.com](https://img.shields.io/website/http/isekairaw.com.svg?label=isekairaw.com&up_message=online&down_message=offline%20%2F%20cloudflare)](http://isekairaw.com)                       | ![Supported](https://img.shields.io/badge/Status-Supported-Green.svg)         | ![Lua](https://img.shields.io/badge/Module-Madara.lua-Purple.svg)     |
-| IsekaiScan      | [![isekaiscan.com](https://img.shields.io/website/http/isekaiscan.com.svg?label=isekaiscan.com&up_message=online&down_message=offline%20%2F%20cloudflare)](http://isekaiscan.com)                   | ![Supported](https://img.shields.io/badge/Status-Supported-Green.svg)         | ![Lua](https://img.shields.io/badge/Module-Madara.lua-Purple.svg)     |
-| MangaDex        | [![mangadex.org](https://img.shields.io/website/https/mangadex.org.svg?label=mangadex.org&up_message=online&down_message=offline%20%2F%20cloudflare)](https://mangadex.org)                         | ![Supported](https://img.shields.io/badge/Status-Supported-Green.svg)         | ![Lua](https://img.shields.io/badge/Module-MangaDex.lua-Purple.svg)   |
-| MangaLife       | [![mangalife.us](https://img.shields.io/website/https/mangalife.us.svg?label=mangalife.us&up_message=online&down_message=offline%20%2F%20cloudflare)](https://mangalife.us)                         | ![Supported](https://img.shields.io/badge/Status-Supported-Green.svg)         | ![Pascal](https://img.shields.io/badge/Module-MangaLife.pas-Blue.svg) |
-| RawNeko         | [![trueneko.online](https://img.shields.io/website/http/trueneko.online.svg?label=trueneko.online&up_message=online&down_message=offline%20%2F%20cloudflare)](http://trueneko.online)               | ![Moved](https://img.shields.io/badge/Status-Moved%20to%20IsekaiRaw-Blue.svg) | ![Lua](https://img.shields.io/badge/Module-Madara.pas-Purple.svg)     |
-| ReadComicOnline | [![readcomiconline.to](https://img.shields.io/website/https/readcomiconline.to.svg?label=readcomiconline.to&up_message=online&down_message=offline%20%2F%20cloudflare)](https://readcomiconline.to) | ![Supported](https://img.shields.io/badge/Status-Supported-Green.svg)         | ![Pascal](https://img.shields.io/badge/Module-KissManga.pas-Blue.svg) |
+**Status**  
+  
+![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg) : All features are implemented and working.  
+![Partial](https://img.shields.io/badge/Status-Partial-yellowgreen.svg) : Not all features are currently implemented.  
+![Broken](https://img.shields.io/badge/Status-Broken-red.svg) : Website changed and broke the module code.  
+![Removed](https://img.shields.io/badge/Status-Removed-inactive.svg) : Website has been removed and is not supported anymore.  
+![Moved](https://img.shields.io/badge/Moved-SomeNewWebsite-blue.svg) : Website has moved (for example to 'SomeNewWebsite'), which is also supported by FMD.  
+  
+**Module**  
+  
+![Lua](https://img.shields.io/badge/Lua-Modulename-blueviolet.svg) : Website is implemented in a Lua module.  
+![Pascal](https://img.shields.io/badge/Pascal-Modulename-blue.svg) : Website is implemented in a Pascal module.  
+  
+---
+  
+| Website         | Domain                                                                                                                                                                                      | Status                                                                        | Module                                                            |
+|:--------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|:-----------------------------------------------------------------:|
+| IsekaiRaw       | [![isekairaw.com](https://img.shields.io/website/http/isekairaw.com.svg?label=isekairaw.com&up_message=online&down_message=offline%20%2F%20cf)](http://isekairaw.com)                       | ![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg)   | ![Lua](https://img.shields.io/badge/Lua-Madara-blueviolet.svg)    |
+| IsekaiScan      | [![isekaiscan.com](https://img.shields.io/website/http/isekaiscan.com.svg?label=isekaiscan.com&up_message=online&down_message=offline%20%2F%20cf)](http://isekaiscan.com)                   | ![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg)   | ![Lua](https://img.shields.io/badge/Lua-Madara-blueviolet.svg)    |
+| MangaDex        | [![mangadex.org](https://img.shields.io/website/https/mangadex.org.svg?label=mangadex.org&up_message=online&down_message=offline%20%2F%20cf)](https://mangadex.org)                         | ![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg)   | ![Lua](https://img.shields.io/badge/Lua-MangaDex-blueviolet.svg)  |
+| MangaLife       | [![mangalife.us](https://img.shields.io/website/https/mangalife.us.svg?label=mangalife.us&up_message=online&down_message=offline%20%2F%20cf)](https://mangalife.us)                         | ![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg)   | ![Pascal](https://img.shields.io/badge/Pascal-MangaLife-Blue.svg) |
+| RawNeko         | [![trueneko.online](https://img.shields.io/website/http/trueneko.online.svg?label=trueneko.online&up_message=online&down_message=offline%20%2F%20cf)](http://trueneko.online)               | ![Moved](https://img.shields.io/badge/Moved-IsekaiRaw-Blue.svg) | ![Lua](https://img.shields.io/badge/Lua-Madara-blueviolet.svg)    |
+| ReadComicOnline | [![readcomiconline.to](https://img.shields.io/website/https/readcomiconline.to.svg?label=readcomiconline.to&up_message=online&down_message=offline%20%2F%20cf)](https://readcomiconline.to) | ![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg)   | ![Pascal](https://img.shields.io/badge/Pascal-KissManga-Blue.svg) |
