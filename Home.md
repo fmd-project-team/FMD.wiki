@@ -12,7 +12,7 @@ On a sidenote: I will look into possible solutions for bypassing Cloudflare auto
 
 ## Troubleshooting Guides
 If you have trouble using FMD you may find some answers here.
-- The Kissmanga workaround below might not work nowadays, if the CloudFlare workarounds above aren't working, try below:
+- The Kissmanga workaround below might not work nowadays, but if the CloudFlare workarounds above aren't working, try this:
 
 > Check if Encryption keys have changed:
 > 1.    Open kissmanga.com -> Open a manga chapter's first page.
