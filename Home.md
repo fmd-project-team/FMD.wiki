@@ -12,6 +12,18 @@ On a sidenote: I will look into possible solutions for bypassing Cloudflare auto
 
 ## Troubleshooting Guides
 If you have trouble using FMD you may find some answers here.
+- The Kissmanga workaround below might not work nowadays, if the CloudFlare workarounds above aren't working, try below:
+
+> Check if Encryption keys have changed:
+> 1.    Open kissmanga.com -> Open a manga chapter's first page.
+> 2.    Right click -> inspect element -> choose "console"
+> 3.    Type **chko** and hit enter. Copy and paste what has returned from that code to a blank text file. For example "mshsdf832nsdbash20asdm".
+> 4.    Now type **CryptoJS.enc.Hex.stringify(iv)** and hit enter. Copy and paste what has returned from that code to a blank text file. For example "a5e8e2e9c2721be0a84ad660c472c1f3"
+> 5.    Open FMD -> Go to "Settings -> Websites -> Options" tab. Paste those codes to **Key** and **Initialization Vector**.
+> 6.    Save.
+> 7.    Restart FMD.
+> 8.    Check again.
+
 
 ## Developer Topics
 Developers or other contributors will find infos here.
