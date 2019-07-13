@@ -30,14 +30,14 @@ Developers or other contributors will find infos here.
 
 ## Useful Informations
 #### Fresh Install
-Since FMD doesn't have a built-in backup utility, if you are experiencing either empty chapter lists or some other problems, check if your IP isn't banned or your ISP hasn't blocked that site. After that, trying _Fresh Install_ might be a solution for you. Here are the files you might want to keep : 
+Since FMD doesn't have a built-in backup utility, if you are experiencing either empty chapter lists or some other problems, check if your IP isn't banned or your ISP hasn't blocked that site. After that, trying _Fresh Install_ might be a solution for you. Here are the files you might want to keep (important ones are **bold**) : 
 
 - ``config\config.ini`` -> Your personal settings (keeps save here info etc)
 - ``config\modules.json`` -> Your personal entries for sites (User Agent etc)
 - ``data\`` -> Manga sites' manga databases. If you've updated them, keep them. (But read the note below)
-- ``works\downloadedchapters.db`` -> As the name says, downloaded manga chapters. 
-- ``works\downloads.db`` -> Download list.
-- ``works\favorites.db`` -> Favorites.
+- **``works\downloadedchapters.db``** -> As the name says, downloaded (but not favorited) manga chapters. If deleted, fmd might find them again.
+- **``works\downloads.db``** -> Active Download list, downloaded but not deleted or haven't started. If deleted, have to add again.
+- **``works\favorites.db``** -> Favorites. Keeps favorite mangas' links etc.
 
 After backing up these files, install FMD again. 
 
