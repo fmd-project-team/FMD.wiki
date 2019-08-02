@@ -3,7 +3,7 @@ Legend
 **Status**  
   
 ![Supported](https://img.shields.io/badge/Status-Supported-BrightGreen.svg) : All features are implemented and working.  
-![Partial](https://img.shields.io/badge/Status-Partial-yellowgreen.svg) : Not all features are currently implemented.  
+![Partial](https://img.shields.io/badge/Status-Partial-yellowgreen.svg) : MangaInfo and ChapterDownload only. MangaLists not supported.  
 ![Broken](https://img.shields.io/badge/Status-Broken-red.svg) : Website changed and broke the module code.  
 ![Removed](https://img.shields.io/badge/Status-Removed-inactive.svg) : Website has been removed and is not supported anymore.  
 ![Moved](https://img.shields.io/badge/Moved-SomeNewWebsite-blue.svg) : Website has moved (for example to 'SomeNewWebsite').  
