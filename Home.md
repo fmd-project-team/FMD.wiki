@@ -39,6 +39,8 @@ Since FMD doesn't have a built-in backup utility, if you are experiencing either
 - **``works\downloads.db``** -> Active Download list, downloaded but not deleted or haven't started. If deleted, have to add again.
 - **``works\favorites.db``** -> Favorites. Keeps favorite mangas' links etc.
 
+**Don't backup config/base.ini, because you need the base.ini from this fork to get updates, etc.!**
+
 After backing up these files, install FMD again. 
 
 _Note for data files: If a manga has changed it's manga pages (from ``a.com/manga`` to ``a.com/mangas/manga`` for example) your favorites and/or manga database for that site might not work._
