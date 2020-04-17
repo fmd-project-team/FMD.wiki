@@ -44,3 +44,24 @@ Since FMD doesn't have a built-in backup utility, if you are experiencing either
 After backing up these files, install FMD again. 
 
 _Note for data files: If a manga has changed it's manga pages (from ``a.com/manga`` to ``a.com/mangas/manga`` for example) your favorites and/or manga database for that site might not work._
+
+#### Advanced Settings
+There are some sites use Cloudflare etc, which see your IP as high traffic/bot etc and bans it, if you have high global settings. You can set lowest settings for sites like these *(This doesn't mean it will keep you safe though)*.
+
+* To do this, go to ``Options`` -> ``Websites`` -> ``Advanced`` -> ``WebsiteName``.
+
+* Then **Set** these to **``1``** :
+```lua
+Enabled=Ticked (True)
+MaxTaskLimit=1
+MaxThreadPerTaskLimit=1
+MaxConnectionLimit=1
+UpdateListNumberOfThread=1
+```
+
+* **Except**, leave this empty (or enter something according to what is written as a note below):
+
+```lua
+UpdateListDirectoryPageNumber=
+```
+* **Note:** *UpdateListDirectoryPageNumber* changes from site to site, so you can leave it empty *(recommended)*, enter it if you know what it is, or enter a number from our list *(it is not always up-to-date though, so you might have problems)*.
