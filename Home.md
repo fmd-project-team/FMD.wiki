@@ -64,4 +64,4 @@ UpdateListNumberOfThread=1
 ```lua
 UpdateListDirectoryPageNumber=
 ```
-* **Note:** *UpdateListDirectoryPageNumber* changes from site to site, so you can leave it empty *(recommended)*, enter it if you know what it is, or enter a number from our list *(it is not always up-to-date though, so you might have problems)*.
+* **Note:** *UpdateListDirectoryPageNumber* changes from site to site, so you can leave it empty *(recommended)*, enter it if you know what it is, or enter a number from [our list](https://github.com/fmd-project-team/FMD-WebsiteDatabases) *(it is not always up-to-date though, so you might have problems)*.
